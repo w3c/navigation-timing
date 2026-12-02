@@ -7,7 +7,7 @@
   <link href="https://www.w3.org/StyleSheets/TR/2021/W3C-ED" rel="stylesheet">
   <meta content="Bikeshed version e0b165ae4, updated Mon Nov 2 15:16:49 2026 -0800" name="generator">
   <link href="https://www.w3.org/TR/navigation-timing-2/" rel="canonical">
-  <meta content="5e3dc37c24846b65634ff054f15db2dc6b23017c" name="revision">
+  <meta content="b2902b1f38848783f25b081b9c1596b64665e4ab" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>
@@ -749,7 +749,7 @@ c-[il] { color: #000000 } /* Literal.Number.Integer.Long */
 </p>
    <h1 class="no-ref p-name" id="title">Navigation Timing Level 2</h1>
    <p id="w3c-state"><a href="https://www.w3.org/standards/types/#ED">Editor’s Draft</a>,
-    <time class="dt-updated" datetime="2026-11-29">29 November 2026</time></p>
+    <time class="dt-updated" datetime="2026-12-02">2 December 2026</time></p>
    <details open>
     <summary>More details about this document</summary>
     <div data-fill-with="spec-metadata">
@@ -1494,7 +1494,7 @@ a DOMString <var>cacheMode</var>, a <code class="idl"><a data-link-type="idl" hr
 
    </ol>
    <p>To <dfn class="dfn-paneled" data-dfn-type="dfn" data-export id="queue-the-navigation-timing-entry"><span class="bs-old-id" id="dfn-queue-the-navigation-timing-entry"></span>queue the navigation timing entry</dfn> for <code class="idl"><a data-link-type="idl" href="https://dom.spec.whatwg.org/#document" id="ref-for-document①">Document</a></code> <var>document</var>,
-<a data-link-type="dfn" href="https://html.spec.whatwg.org/multipage/nav-history-apis.html#queue-a-navigation-performanceentry" id="ref-for-queue-a-navigation-performanceentry">queue</a> <var>document</var>’s
+<a data-link-type="dfn" href="https://www.w3.org/TR/performance-timeline/#dfn-queue-a-performanceentry" id="ref-for-dfn-queue-a-performanceentry">queue</a> <var>document</var>’s
 <a data-link-type="dfn" href="#document-navigation-timing-entry" id="ref-for-document-navigation-timing-entry">navigation timing entry</a>.
 
 </p>
@@ -2396,7 +2396,6 @@ and Zhiheng Wang for their contributions to this work.</p>
      <li><span class="dfn-paneled" id="3ce53adc">not restored reasons</span>
      <li><span class="dfn-paneled" id="73f2776a">previous document unload timing</span>
      <li><span class="dfn-paneled" id="735fb1d3">prompt to unload a document</span>
-     <li><span class="dfn-paneled" id="6a91ee6f">queue a navigation performanceentry</span>
      <li><span class="dfn-paneled" id="b75a7d23">realm</span>
      <li><span class="dfn-paneled" id="e20091a5">Refresh pragma directive</span>
      <li><span class="dfn-paneled" id="73471fe5">relaxing the same-origin restriction</span>
@@ -2423,6 +2422,7 @@ and Zhiheng Wang for their contributions to this work.</p>
      <li><span class="dfn-paneled" id="61f06c86">PerformanceEntry</span>
      <li><span class="dfn-paneled" id="fabd3046">duration</span>
      <li><span class="dfn-paneled" id="8a7f1e7f">performance entry buffer</span>
+     <li><span class="dfn-paneled" id="4b321fab">Queue a PerformanceEntry</span>
      <li><span class="dfn-paneled" id="cc7c9b78">startTime</span>
      <li><span class="dfn-paneled" id="97cc962f">supportedEntryTypes</span>
     </ul>
@@ -2820,6 +2820,7 @@ let dfnPanelData = {
 "447a3f0c": {"dfnID":"447a3f0c","dfnText":"DOMContentLoaded","external":true,"refSections":[{"refs":[{"id":"ref-for-the-end:event-domcontentloaded"},{"id":"ref-for-the-end:event-domcontentloaded\u2460"}],"title":"3.3. \n  The PerformanceNavigationTiming interface\n"}],"url":"https://html.spec.whatwg.org/multipage/parsing.html#the-end:event-domcontentloaded"},
 "450958f7": {"dfnID":"450958f7","dfnText":"unsigned short","external":true,"refSections":[{"refs":[{"id":"ref-for-idl-unsigned-short"}],"title":"3.3. \n  The PerformanceNavigationTiming interface\n"},{"refs":[{"id":"ref-for-idl-unsigned-short\u2460"},{"id":"ref-for-idl-unsigned-short\u2461"},{"id":"ref-for-idl-unsigned-short\u2462"},{"id":"ref-for-idl-unsigned-short\u2463"},{"id":"ref-for-idl-unsigned-short\u2464"},{"id":"ref-for-idl-unsigned-short\u2465"}],"title":"8.2. \n  The PerformanceNavigation interface\n"}],"url":"https://webidl.spec.whatwg.org/#idl-unsigned-short"},
 "48a44355": {"dfnID":"48a44355","dfnText":"document load timing info","external":true,"refSections":[{"refs":[{"id":"ref-for-document-load-timing-info"}],"title":"3.3. \n  The PerformanceNavigationTiming interface\n"}],"url":"https://html.spec.whatwg.org/multipage/dom.html#document-load-timing-info"},
+"4b321fab": {"dfnID":"4b321fab","dfnText":"Queue a PerformanceEntry","external":true,"refSections":[{"refs":[{"id":"ref-for-dfn-queue-a-performanceentry"}],"title":"5. Creating a navigation timing entry"}],"url":"https://www.w3.org/TR/performance-timeline/#dfn-queue-a-performanceentry"},
 "4eb8f82a": {"dfnID":"4eb8f82a","dfnText":"service worker timing info","external":true,"refSections":[{"refs":[{"id":"ref-for-service-worker-timing-info"}],"title":"3.3. \n  The PerformanceNavigationTiming interface\n"},{"refs":[{"id":"ref-for-service-worker-timing-info\u2460"}],"title":"5. Creating a navigation timing entry"}],"url":"https://w3c.github.io/ServiceWorker/#service-worker-timing-info"},
 "4ef598f5": {"dfnID":"4ef598f5","dfnText":"workerStart","external":true,"refSections":[{"refs":[{"id":"ref-for-dom-performanceresourcetiming-workerstart"},{"id":"ref-for-dom-performanceresourcetiming-workerstart\u2460"}],"title":"3.2. Relation to the PerformanceResourceTiming interface"}],"url":"https://w3c.github.io/resource-timing/#dom-performanceresourcetiming-workerstart"},
 "5192865e": {"dfnID":"5192865e","dfnText":"update the session history with the new page","external":true,"refSections":[{"refs":[{"id":"ref-for-update-the-session-history-with-the-new-page"}],"title":"6.1. Information disclosure"},{"refs":[{"id":"ref-for-update-the-session-history-with-the-new-page\u2460"}],"title":"7. Security Considerations"}],"url":"https://html.spec.whatwg.org/multipage/#update-the-session-history-with-the-new-page"},
@@ -2828,7 +2829,6 @@ let dfnPanelData = {
 "617bd988": {"dfnID":"617bd988","dfnText":"unload a document","external":true,"refSections":[{"refs":[{"id":"ref-for-unload-a-document"}],"title":"8.1. \n  The PerformanceTiming interface\n"}],"url":"https://html.spec.whatwg.org/multipage/browsing-the-web.html#unload-a-document"},
 "61f06c86": {"dfnID":"61f06c86","dfnText":"PerformanceEntry","external":true,"refSections":[{"refs":[{"id":"ref-for-performanceentry"},{"id":"ref-for-performanceentry\u2460"}],"title":"3.1. Relation to the PerformanceEntry interface"}],"url":"https://w3c.github.io/performance-timeline/#performanceentry"},
 "6a4ec590": {"dfnID":"6a4ec590","dfnText":"hh-default","external":true,"refSections":[{"refs":[{"id":"ref-for-hh-default"}],"title":"3.3.1. The NavigationTimingType enum"},{"refs":[{"id":"ref-for-hh-default\u2460"}],"title":"8.2. \n  The PerformanceNavigation interface\n"}],"url":"https://html.spec.whatwg.org/multipage/browsing-the-web.html#hh-default"},
-"6a91ee6f": {"dfnID":"6a91ee6f","dfnText":"queue a navigation performanceentry","external":true,"refSections":[{"refs":[{"id":"ref-for-queue-a-navigation-performanceentry"}],"title":"5. Creating a navigation timing entry"}],"url":"https://html.spec.whatwg.org/multipage/nav-history-apis.html#queue-a-navigation-performanceentry"},
 "73471fe5": {"dfnID":"73471fe5","dfnText":"relaxing the same-origin restriction","external":true,"refSections":[{"refs":[{"id":"ref-for-relaxing-the-same-origin-restriction"}],"title":"6.1. Information disclosure"}],"url":"https://html.spec.whatwg.org/multipage/origin.html#relaxing-the-same-origin-restriction"},
 "735fb1d3": {"dfnID":"735fb1d3","dfnText":"prompt to unload a document","external":true,"refSections":[{"refs":[{"id":"ref-for-prompt-to-unload-a-document"}],"title":"8.1. \n  The PerformanceTiming interface\n"}],"url":"https://html.spec.whatwg.org/multipage/browsing-the-web.html#prompt-to-unload-a-document"},
 "73f2776a": {"dfnID":"73f2776a","dfnText":"previous document unload timing","external":true,"refSections":[{"refs":[{"id":"ref-for-previous-document-unload-timing"}],"title":"5. Creating a navigation timing entry"}],"url":"https://html.spec.whatwg.org/multipage/dom.html#previous-document-unload-timing"},
@@ -3370,7 +3370,6 @@ let refsData = {
 "https://html.spec.whatwg.org/multipage/nav-history-apis.html#concept-document-window": {"displayText":"associated Document","export":true,"for_":[],"level":"1","normative":true,"shortname":"html","spec":"html","status":"current","text":"associated document","type":"dfn","url":"https://html.spec.whatwg.org/multipage/nav-history-apis.html#concept-document-window"},
 "https://html.spec.whatwg.org/multipage/nav-history-apis.html#create-a-notrestoredreasons-object": {"displayText":"create a notrestoredreasons object","export":true,"for_":[],"level":"","normative":true,"shortname":"html","spec":"html","status":"anchor-block","text":"create a notrestoredreasons object","type":"dfn","url":"https://html.spec.whatwg.org/multipage/nav-history-apis.html#create-a-notrestoredreasons-object"},
 "https://html.spec.whatwg.org/multipage/nav-history-apis.html#notrestoredreasons": {"displayText":"NotRestoredReasons","export":true,"for_":[],"level":"","normative":true,"shortname":"html","spec":"html","status":"anchor-block","text":"NotRestoredReasons","type":"interface","url":"https://html.spec.whatwg.org/multipage/nav-history-apis.html#notrestoredreasons"},
-"https://html.spec.whatwg.org/multipage/nav-history-apis.html#queue-a-navigation-performanceentry": {"displayText":"queue a navigation performanceentry","export":true,"for_":[],"level":"","normative":true,"shortname":"html","spec":"html","status":"anchor-block","text":"queue a navigation performanceentry","type":"dfn","url":"https://html.spec.whatwg.org/multipage/nav-history-apis.html#queue-a-navigation-performanceentry"},
 "https://html.spec.whatwg.org/multipage/origin.html#relaxing-the-same-origin-restriction": {"displayText":"relaxing the same-origin restriction","export":true,"for_":[],"level":"","normative":true,"shortname":"html","spec":"html","status":"anchor-block","text":"relaxing the same-origin restriction","type":"dfn","url":"https://html.spec.whatwg.org/multipage/origin.html#relaxing-the-same-origin-restriction"},
 "https://html.spec.whatwg.org/multipage/parsing.html#the-end": {"displayText":"the end","export":true,"for_":[],"level":"","normative":true,"shortname":"html","spec":"html","status":"anchor-block","text":"the end","type":"dfn","url":"https://html.spec.whatwg.org/multipage/parsing.html#the-end"},
 "https://html.spec.whatwg.org/multipage/parsing.html#the-end:event-domcontentloaded": {"displayText":"DOMContentLoaded","export":true,"for_":[],"level":"","normative":true,"shortname":"html","spec":"html","status":"anchor-block","text":"domcontentloaded","type":"dfn","url":"https://html.spec.whatwg.org/multipage/parsing.html#the-end:event-domcontentloaded"},
@@ -3417,6 +3416,7 @@ let refsData = {
 "https://webidl.spec.whatwg.org/#idl-unsigned-short": {"displayText":"unsigned short","export":true,"for_":[],"level":"1","normative":true,"shortname":"webidl","spec":"webidl","status":"current","text":"unsigned short","type":"interface","url":"https://webidl.spec.whatwg.org/#idl-unsigned-short"},
 "https://webidl.spec.whatwg.org/#this": {"displayText":"this","export":true,"for_":[],"level":"1","normative":true,"shortname":"webidl","spec":"webidl","status":"current","text":"this","type":"dfn","url":"https://webidl.spec.whatwg.org/#this"},
 "https://www.w3.org/TR/performance-timeline/#dfn-performance-entry-buffer": {"displayText":"performance entry buffer","export":true,"for_":[],"level":"2","normative":true,"shortname":"performance-timeline","spec":"performance-timeline-2","status":"anchor-block","text":"performance entry buffer","type":"dfn","url":"https://www.w3.org/TR/performance-timeline/#dfn-performance-entry-buffer"},
+"https://www.w3.org/TR/performance-timeline/#dfn-queue-a-performanceentry": {"displayText":"Queue a PerformanceEntry","export":true,"for_":[],"level":"2","normative":true,"shortname":"performance-timeline","spec":"performance-timeline-2","status":"anchor-block","text":"queue a performanceentry","type":"dfn","url":"https://www.w3.org/TR/performance-timeline/#dfn-queue-a-performanceentry"},
 "https://www.w3.org/TR/performance-timeline/#supportedentrytypes-attribute": {"displayText":"supportedEntryTypes","export":true,"for_":[],"level":"2","normative":true,"shortname":"performance-timeline","spec":"performance-timeline-2","status":"anchor-block","text":"supportedEntryTypes","type":"attribute","url":"https://www.w3.org/TR/performance-timeline/#supportedentrytypes-attribute"},
 "https://www.w3.org/TR/resource-timing/#dfn-setup-the-resource-timing-entry": {"displayText":"setup the resource timing entry","export":true,"for_":[],"level":"2","normative":true,"shortname":"resource-timing","spec":"resource-timing-2","status":"anchor-block","text":"setup the resource timing entry","type":"dfn","url":"https://www.w3.org/TR/resource-timing/#dfn-setup-the-resource-timing-entry"},
 };
