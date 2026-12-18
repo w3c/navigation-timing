@@ -545,7 +545,7 @@ A {{PerformanceNavigationTiming}} has an associated null or [=service worker tim
       <li>Find the first index |idx| with |cdf| &gt;= |q|.
         <ul>
           <li>If |idx| is 0, return {{PerformanceEntry/duration}} for |sorted_records|[0].</li>
-          <li>If no such |idx| exists, return {{PerformanceEntry/duration}} for |sorted_records|[n].</li>
+          <li>If no such |idx| exists, return {{PerformanceEntry/duration}} for the last record in |sorted_records|.</li>
         </ul>
       </li>
       <li>
@@ -630,7 +630,7 @@ interface PerformanceTimingConfidence {
   </dt>
   <dd>
     <p>
-      This attribute must return a real number the interval [0, 1),
+      This attribute must return a real number in the interval [0, 1),
       indicating how often noise is applied when exposing the
       confidence {{PerformanceTimingConfidence/value}}.
     </p>
