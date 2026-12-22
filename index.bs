@@ -250,13 +250,13 @@ interface:
   <li>The {{PerformanceResourceTiming/redirectStart}} getter steps are to perform the following steps:
     <ol>
       <li>If |this|'s [=PerformanceNavigationTiming/redirect count=] is 0, return 0.
-      <li>Otherwise return |this|'s {{PerformanceResourceTiming/redirectStart}}.
+      <li>Otherwise, return the result of running the {{PerformanceResourceTiming/redirectStart}} getter steps defined in [[RESOURCE-TIMING-2]] with [=this=] as the receiver.
     </ol>
   </li>
   <li>The {{PerformanceResourceTiming/redirectEnd}} getter steps are to perform the following steps:
     <ol>
       <li>If |this|'s [=PerformanceNavigationTiming/redirect count=] is 0, return 0.
-        <li>Otherwise return |this|'s {{PerformanceResourceTiming/redirectEnd}}.
+      <li>Otherwise, return the result of running the {{PerformanceResourceTiming/redirectEnd}} getter steps defined in [[RESOURCE-TIMING-2]] with [=this=] as the receiver.
     </ol>
     <p class="note">
       Though `redirectStart` and `redirectEnd` are exposed in {{PerformanceResourceTiming}}, they
