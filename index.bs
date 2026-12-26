@@ -353,8 +353,8 @@ A {{PerformanceNavigationTiming}} has an associated
 A {{PerformanceNavigationTiming}} has an associated
 {{DOMHighResTimeStamp}} <dfn data-dfn-for="PerformanceNavigationTiming" oldids="dfn-critical-ch-restart-time">`Critical-CH` restart time</dfn>.
 
-A {{PerformanceNavigationTiming}} has an associated
-{{NotRestoredReasons}} <dfn data-dfn-for="PerformanceNavigationTiming" oldids="dfn-not-restored-reasons">not restored reasons</dfn>.
+A {{PerformanceNavigationTiming}} has an associated null or
+{{NotRestoredReasons}} <dfn data-dfn-for="PerformanceNavigationTiming" oldids="dfn-not-restored-reasons">not restored reasons</dfn>, initially null.
 
 A {{PerformanceNavigationTiming}} has an associated null or
 {{PerformanceTimingConfidenceValue}} <dfn data-dfn-for="PerformanceNavigationTiming" oldids="dfn-confidence-value">confidence value</dfn>,
@@ -746,9 +746,11 @@ a DOMString |cacheMode|, a {{DOMHighResTimeStamp}} |criticalCHRestart|, and a [=
   <li>Set |document|'s <span>navigation timing entry</span> to |navigationTimingEntry|.
   <li>Set |navigationTimingEntry|'s <a for="PerformanceNavigationTiming">`Critical-CH` restart time</a>
   to |criticalCHRestart|.
-  <li> Set |navigationTimingEntry|'s [=PerformanceNavigationTiming/not restored reasons=]
+  <li>If |document|'s [=Document/not restored reasons=] is not null, set
+  |navigationTimingEntry|'s [=PerformanceNavigationTiming/not restored reasons=]
   to the result of <a data-lt="create a notrestoredreasons object">creating a
-  NotRestoredReasons object</a> given |document|'s [=Document/not restored reasons=].</li>
+  NotRestoredReasons object</a> given |document|'s [=Document/not restored reasons=]
+  and |global|'s [=global object/realm=].</li>
   <li>add |navigationTimingEntry| to |global|'s
   [=performance entry buffer=].
 </ol>
