@@ -487,7 +487,7 @@ A {{PerformanceNavigationTiming}} has an associated null or [=service worker tim
     </ol>
   </li>
   <li>Let |confidence| be a new {{PerformanceTimingConfidence}} object created in
-  [=this=]'s [=relevant settings object=]'s [=relevant realm=].</li>
+  [=this=]'s [=relevant realm=].</li>
   <li>Set |confidence|'s {{PerformanceTimingConfidence/randomizedTriggerRate}} to |p|.</li>
   <li>Set |confidence|'s {{PerformanceTimingConfidence/value}} to |this|'s
   <a for="PerformanceNavigationTiming">confidence value</a>.</li>
